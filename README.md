@@ -65,3 +65,7 @@ Notes / honesty flags:
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/Lesterbiubiu/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 Built for make.fun — see the bounty: https://make.fun/bounty/black-friday-deal-finder-01
+
+[![Black Friday Deal Finder — make.fun bounty](https://make.fun/bounty/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
+[Black Friday Deal Finder on make.fun](https://make.fun/bounty/black-friday-deal-finder-01)
+Built for the make.fun bounty: https://make.fun/bounty/black-friday-deal-finder-01

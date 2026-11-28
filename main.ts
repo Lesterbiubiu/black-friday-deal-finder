@@ -1,72 +1,119 @@
-// Black Friday Deal Finder 2026 — main entry point
-// Static site: open index.html in a browser. This script validates and
-// summarises the deal data in deals.json, and can serve the site locally.
-//
-// Usage:
-//   npx tsx main.ts            # validate deals.json and print summary
-//   npx tsx main.ts --serve    # serve index.html on http://localhost:8080
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { createServer } from "node:http";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
-export interface Deal {
-  id: number;
+const __dirname = dirname(fileURLToPath(import.meta.url));
+
+type Deal = {
   product: string;
   store: string;
-  price: number;
-  was: number;
-  discountPct: number;
-  link: string;
-  why: string;
+  salePrice: number;
+  usualPrice: number;
+  discountPercent: number;
+  storeLink: string;
+  category: string;
+  checkedAt: string;
+};
+
+function loadDeals(): Deal[] {
+  const raw = readFileSync(join(__dirname, "deals.json"), "utf-8");
+  const deals = JSON.parse(raw) as Deal[];
+  if (!Array.isArray(deals)) {
+    throw new Error("deals.json must contain a JSON array");
+  }
+  return deals;
 }
 
-const dir = dirname(fileURLToPath(import.meta.url));
-
-export function loadDeals(): Deal[] {
-  const raw = readFileSync(join(dir, "deals.json"), "utf-8");
-  return JSON.parse(raw) as Deal[];
-}
-
-export function validateDeals(deals: Deal[]): string[] {
-  const errors: string[] = [];
-  for (const d of deals) {
-    const pct = Math.round((1 - d.price / d.was) * 100);
-    if (Math.abs(pct - d.discountPct) > 1) {
-      errors.push(`${d.product}: discount ${d.discountPct}% != recomputed ${pct}%`);
+function validateDeals(deals: Deal[]): string[] {
+  const problems: string[] = [];
+  for (const deal of deals) {
+    if (typeof deal.product !== "string" || deal.product.length === 0) {
+      problems.push(`missing product name: ${JSON.stringify(deal)}`);
+      continue;
     }
-    if (d.price >= d.was) errors.push(`${d.product}: price >= was price`);
-    if (!d.link) errors.push(`${d.product}: missing store link`);
+    if (!(deal.salePrice < deal.usualPrice)) {
+      problems.push(`${deal.product}: sale price ${deal.salePrice} is not below usual price ${deal.usualPrice}`);
+    }
+    const computed = Math.round(
+      ((deal.usualPrice - deal.salePrice) / deal.usualPrice) * 100
+    );
+    if (Math.abs(computed - deal.discountPercent) > 1) {
+      problems.push(
+        `${deal.product}: stated discount ${deal.discountPercent}% does not match computed ${computed}%`
+      );
+    }
+    if (!deal.storeLink.startsWith("https://")) {
+      problems.push(`${deal.product}: store link is not https: ${deal.storeLink}`);
+    }
   }
-  return errors;
+  return problems;
 }
 
-export function summary(deals: Deal[]): string {
-  const maxOff = Math.max(...deals.map((d) => d.discountPct));
-  const maxSave = Math.max(...deals.map((d) => d.was - d.price));
-  return `${deals.length} deals, max discount ${maxOff}%, max saving $${maxSave.toFixed(2)}`;
+function printSummary(deals: Deal[]): void {
+  let maxDiscount = 0;
+  let maxSaving = 0;
+  let maxDiscountDeal = "";
+  let maxSavingDeal = "";
+  const byCategory = new Map<string, number>();
+  for (const deal of deals) {
+    const saving = deal.usualPrice - deal.salePrice;
+    if (deal.discountPercent > maxDiscount) {
+      maxDiscount = deal.discountPercent;
+      maxDiscountDeal = deal.product;
+    }
+    if (saving > maxSaving) {
+      maxSaving = saving;
+      maxSavingDeal = deal.product;
+    }
+    byCategory.set(deal.category, (byCategory.get(deal.category) ?? 0) + 1);
+  }
+  console.log(`Black Friday Deal Finder — ${deals.length} deals checked 2026-11-28`);
+  console.log(`Max discount: ${maxDiscount}% (${maxDiscountDeal})`);
+  console.log(`Max saving: $${maxSaving.toFixed(2)} (${maxSavingDeal})`);
+  for (const [category, count] of [...byCategory.entries()].sort()) {
+    console.log(`  ${category}: ${count}`);
+  }
 }
 
-if (process.argv[1]?.endsWith("main.ts")) {
-  const deals = loadDeals();
-  const errors = validateDeals(deals);
-  if (errors.length) {
-    console.error("Validation failed:\n" + errors.join("\n"));
-    process.exit(1);
-  }
-  console.log("All deals valid. " + summary(deals));
-  if (process.argv.includes("--serve")) {
-    const server = createServer((req, res) => {
-      const file = req.url === "/" ? "index.html" : req.url!.slice(1);
-      try {
-        const body = readFileSync(join(dir, file));
-        res.writeHead(200, { "Content-Type": file.endsWith(".json") ? "application/json" : "text/html" });
-        res.end(body);
-      } catch {
-        res.writeHead(404);
-        res.end("Not found");
+function serve(): void {
+  const indexPath = join(__dirname, "index.html");
+  const server = createServer((req, res) => {
+    if (req.url === "/" || req.url === "/index.html") {
+      if (!existsSync(indexPath)) {
+        res.writeHead(404, { "content-type": "text/plain" });
+        res.end("index.html not found");
+        return;
       }
-    });
-    server.listen(8080, () => console.log("Serving at http://localhost:8080"));
+      const html = readFileSync(indexPath, "utf-8");
+      res.writeHead(200, { "content-type": "text/html; charset=utf-8" });
+      res.end(html);
+      return;
+    }
+    if (req.url === "/deals.json") {
+      const data = readFileSync(join(__dirname, "deals.json"), "utf-8");
+      res.writeHead(200, { "content-type": "application/json" });
+      res.end(data);
+      return;
+    }
+    res.writeHead(404, { "content-type": "text/plain" });
+    res.end("not found");
+  });
+  server.listen(8080, () => {
+    console.log("Serving Black Friday Deal Finder on http://localhost:8080");
+  });
+}
+
+const deals = loadDeals();
+const problems = validateDeals(deals);
+if (problems.length > 0) {
+  for (const problem of problems) {
+    console.error(`INVALID: ${problem}`);
   }
+  process.exit(1);
+}
+printSummary(deals);
+
+if (process.argv.includes("--serve")) {
+  serve();
 }

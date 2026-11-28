@@ -1,326 +1,282 @@
-{
-  "blackFriday": "2026-11-27",
-  "checked": "2026-11-28",
-  "cyberMonday": "2026-11-30",
-  "deals": [
-    {
-      "category": "Audio",
-      "discountPct": 40,
-      "id": 1,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 149,
-      "product": "Apple AirPods Pro 3",
-      "store": "Amazon",
-      "was": 249,
-      "why": "$100 off \u2014 lowest price yet, same price at Best Buy, Walmart and Target."
-    },
-    {
-      "category": "TVs",
-      "discountPct": 68,
-      "id": 2,
-      "link": "https://www.bestbuy.com/site/electronics/black-friday-deals",
-      "price": 799.99,
-      "product": "Hisense 98-inch QD5 QLED TV (2026)",
-      "store": "Best Buy",
-      "was": 2499.99,
-      "why": "Biggest dollar saving on the board: $1,700 off a 98-inch TV. Best Buy doorbuster, ends Nov 28."
-    },
-    {
-      "category": "Smart Home",
-      "discountPct": 67,
-      "id": 3,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 19.99,
-      "product": "Amazon Fire TV Stick 4K",
-      "store": "Amazon",
-      "was": 59.99,
-      "why": "67% off, no Prime needed. The cheapest real deal in the sale."
-    },
-    {
-      "category": "Audio",
-      "discountPct": 67,
-      "id": 4,
-      "link": "https://www.walmart.com/shop/deals/black-friday",
-      "price": 99,
-      "product": "Beats Studio Pro headphones",
-      "store": "Walmart",
-      "was": 299,
-      "why": "$200 off \u2014 one of the deepest headphone cuts of Black Friday 2026."
-    },
-    {
-      "category": "Audio",
-      "discountPct": 57,
-      "id": 5,
-      "link": "https://www.bestbuy.com/site/electronics/black-friday-deals",
-      "price": 169.99,
-      "product": "Sony WH-1000XM5 noise-cancelling headphones",
-      "store": "Best Buy",
-      "was": 398,
-      "why": "$228 off the flagship Sony ANC headphones."
-    },
-    {
-      "category": "Home",
-      "discountPct": 55,
-      "id": 6,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 269.95,
-      "product": "Dyson V9 Motorbar vacuum",
-      "store": "Amazon",
-      "was": 599.99,
-      "why": "55% off, lowest recorded price for the V9."
-    },
-    {
-      "category": "TVs",
-      "discountPct": 51,
-      "id": 7,
-      "link": "https://www.bestbuy.com/site/electronics/black-friday-deals",
-      "price": 229.99,
-      "product": "TCL 65-inch 4K Fire TV",
-      "store": "Best Buy",
-      "was": 469.99,
-      "why": "$240 off \u2014 the best big-TV price per inch in the sale."
-    },
-    {
-      "category": "Storage",
-      "discountPct": 49,
-      "id": 8,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 349.99,
-      "product": "Samsung 9100 PRO 2TB Gen5 SSD",
-      "store": "Amazon",
-      "was": 679.97,
-      "why": "14,700 MB/s Gen5 drive at nearly half price."
-    },
-    {
-      "category": "TVs",
-      "discountPct": 48,
-      "id": 9,
-      "link": "https://www.bestbuy.com/site/electronics/black-friday-deals",
-      "price": 1399.99,
-      "product": "LG 65-inch C6 OLED TV",
-      "store": "Best Buy",
-      "was": 2699.99,
-      "why": "$1,300 off a 65-inch OLED \u2014 the premium-TV pick."
-    },
-    {
-      "category": "Laptops",
-      "discountPct": 44,
-      "id": 10,
-      "link": "https://www.bestbuy.com/site/electronics/black-friday-deals",
-      "price": 449.99,
-      "product": "HP OmniBook 5 14-inch OLED touchscreen laptop",
-      "store": "Best Buy",
-      "was": 799.99,
-      "why": "$350 off an OLED laptop under $450."
-    },
-    {
-      "category": "TVs",
-      "discountPct": 43,
-      "id": 11,
-      "link": "https://www.walmart.com/shop/deals/black-friday",
-      "price": 228,
-      "product": "Hisense 65-inch H5R1 4K Roku TV",
-      "store": "Walmart",
-      "was": 398,
-      "why": "Cheapest 65-inch TV in the sale."
-    },
-    {
-      "category": "Smart Home",
-      "discountPct": 38,
-      "id": 12,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 18,
-      "product": "Apple AirTag 2 (single)",
-      "store": "Amazon",
-      "was": 29,
-      "why": "All-time low, 38% off."
-    },
-    {
-      "category": "Tablets",
-      "discountPct": 35,
-      "id": 13,
-      "link": "https://www.target.com/c/black-friday",
-      "price": 129.99,
-      "product": "Kindle Paperwhite",
-      "store": "Target",
-      "was": 199.99,
-      "why": "$70 off at Target."
-    },
-    {
-      "category": "Phones",
-      "discountPct": 32,
-      "id": 14,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 949.99,
-      "product": "Samsung Galaxy S26 Ultra 256GB",
-      "store": "Amazon",
-      "was": 1399.99,
-      "why": "$450 off Samsung's flagship phone."
-    },
-    {
-      "category": "Wearables",
-      "discountPct": 28,
-      "id": 15,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 179,
-      "product": "Apple Watch SE 3 (40mm GPS)",
-      "store": "Amazon",
-      "was": 249,
-      "why": "$70 off the entry Apple Watch."
-    },
-    {
-      "category": "Gaming",
-      "discountPct": 28,
-      "id": 16,
-      "link": "https://www.walmart.com/shop/deals/black-friday",
-      "price": 54,
-      "product": "PS5 DualSense wireless controller",
-      "store": "Walmart",
-      "was": 74.99,
-      "why": "$21 off, also $54.99 at Target."
-    },
-    {
-      "category": "Phones",
-      "discountPct": 27,
-      "id": 17,
-      "link": "https://www.bestbuy.com/site/electronics/black-friday-deals",
-      "price": 799,
-      "product": "iPhone Air 256GB",
-      "store": "Best Buy",
-      "was": 1099,
-      "why": "$300 off Apple's thinnest iPhone."
-    },
-    {
-      "category": "Smart Home",
-      "discountPct": 27,
-      "id": 18,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 159.99,
-      "product": "Amazon Echo Studio",
-      "store": "Amazon",
-      "was": 219.99,
-      "why": "$60 off Amazon's best-sounding Echo."
-    },
-    {
-      "category": "Wearables",
-      "discountPct": 25,
-      "id": 19,
-      "link": "https://www.bestbuy.com/site/electronics/black-friday-deals",
-      "price": 300,
-      "product": "Google Pixel Watch 5 (41mm)",
-      "store": "Best Buy",
-      "was": 400,
-      "why": "$100 off the 41mm Pixel Watch 5."
-    },
-    {
-      "category": "Wearables",
-      "discountPct": 25,
-      "id": 20,
-      "link": "https://www.target.com/c/black-friday",
-      "price": 299.99,
-      "product": "Apple Watch Series 12 (42mm GPS)",
-      "store": "Target",
-      "was": 399.99,
-      "why": "$100 off the Series 12."
-    },
-    {
-      "category": "Laptops",
-      "discountPct": 23,
-      "id": 21,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 999,
-      "product": "Apple MacBook Air 13-inch (M5, 16GB/512GB)",
-      "store": "Amazon",
-      "was": 1299,
-      "why": "$300 off \u2014 the best MacBook Air price of the sale (also $1,049 at Best Buy)."
-    },
-    {
-      "category": "Tablets",
-      "discountPct": 16,
-      "id": 22,
-      "link": "https://www.target.com/c/black-friday",
-      "price": 379,
-      "product": "Apple iPad (A16, 128GB)",
-      "store": "Target",
-      "was": 449,
-      "why": "Cheapest iPad, $70 off."
-    },
-    {
-      "category": "Gaming",
-      "discountPct": 15,
-      "id": 23,
-      "link": "https://www.walmart.com/shop/deals/black-friday",
-      "price": 297,
-      "product": "Meta Quest 3S 128GB",
-      "store": "Walmart",
-      "was": 349.99,
-      "why": "$53 off the entry VR headset."
-    },
-    {
-      "category": "Laptops",
-      "discountPct": 14,
-      "id": 24,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 599,
-      "product": "Apple MacBook Neo 256GB",
-      "store": "Amazon",
-      "was": 699,
-      "why": "$100 off the cheapest MacBook."
-    },
-    {
-      "category": "Audio",
-      "discountPct": 60,
-      "id": 25,
-      "link": "https://www.target.com/c/black-friday",
-      "price": 79.99,
-      "product": "Beats Solo 4 headphones",
-      "store": "Target",
-      "was": 199.99,
-      "why": "$120 off \u2014 60% off at Target."
-    },
-    {
-      "category": "Gaming",
-      "discountPct": 9,
-      "id": 26,
-      "link": "https://www.walmart.com/shop/deals/black-friday",
-      "price": 499,
-      "product": "Nintendo Switch 2 + Mario Kart World bundle",
-      "store": "Walmart",
-      "was": 549.99,
-      "why": "Only $50 off, but the best gaming deal of the weekend \u2014 the bundle is otherwise full price everywhere."
-    },
-    {
-      "category": "Fashion",
-      "discountPct": 17,
-      "id": 27,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 78.53,
-      "product": "Nike Air Max Excee sneakers",
-      "store": "Amazon",
-      "was": 95,
-      "why": "Nike sneakers at 17% off on Amazon during Black Friday Week."
-    },
-    {
-      "category": "Fashion",
-      "discountPct": 18,
-      "id": 28,
-      "link": "https://www.amazon.com/blackfriday",
-      "price": 94.54,
-      "product": "Nike Air Max Portal sneakers",
-      "store": "Amazon",
-      "was": 115,
-      "why": "18% off Nike Air Max Portal on Amazon."
-    }
-  ],
-  "note": "All prices were checked against live reporting on 2026-11-28 (The Shortcut, 9to5Toys, AppleInsider, TradingView/Benzinga, BeeBulletin). Prices change hourly and stock sells out \u2014 verify the live price on the store page before buying.",
-  "sources": [
-    "https://www.theshortcut.com/p/black-friday-deals",
-    "https://9to5toys.com/2026/11/27/best-apple-black-friday-deals-airpods-pro-macbook-ipad-airtags-2/",
-    "https://9to5toys.com/2026/11/24/apple-black-friday-deals-airpods-pro-m6-macbook-airtag/",
-    "https://appleinsider.com/deals/black-friday",
-    "https://www.tradingview.com/news/benzinga:4abf2922c094b:0-black-friday-2026-tech-deals-airpods-pro-3-for-149-65-inch-tvs-for-228-and-laptops-under-450-at-major-retailers/",
-    "https://beebulletin.com/black-friday-sale-dates-by-store/",
-    "https://trendthread.space/black-friday-week-2026-deals.html"
-  ],
-  "title": "Black Friday Deal Finder 2026"
-}
+[
+  {
+    "product": "Hisense 98-inch QD5 QLED 4K Smart Fire TV",
+    "store": "Best Buy",
+    "salePrice": 799.99,
+    "usualPrice": 2499.99,
+    "discountPercent": 68,
+    "storeLink": "https://www.bestbuy.com",
+    "category": "TV",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Amazon Fire TV Stick 4K",
+    "store": "Amazon",
+    "salePrice": 19.99,
+    "usualPrice": 59.99,
+    "discountPercent": 67,
+    "storeLink": "https://www.amazon.com",
+    "category": "Streaming",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Beats Studio Pro Wireless Noise-Cancelling Headphones",
+    "store": "Walmart",
+    "salePrice": 99,
+    "usualPrice": 299,
+    "discountPercent": 67,
+    "storeLink": "https://www.walmart.com",
+    "category": "Audio",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Beats Solo 4 Wireless On-Ear Headphones",
+    "store": "Target",
+    "salePrice": 79.99,
+    "usualPrice": 199.99,
+    "discountPercent": 60,
+    "storeLink": "https://www.target.com",
+    "category": "Audio",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Sony WH-1000XM5 Wireless Noise-Cancelling Headphones",
+    "store": "Best Buy",
+    "salePrice": 169.99,
+    "usualPrice": 398,
+    "discountPercent": 57,
+    "storeLink": "https://www.bestbuy.com",
+    "category": "Audio",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple AirPods Pro 3",
+    "store": "Amazon",
+    "salePrice": 149,
+    "usualPrice": 249,
+    "discountPercent": 40,
+    "storeLink": "https://www.amazon.com",
+    "category": "Audio",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple MacBook Air 13-inch (M5, 16GB, 512GB)",
+    "store": "Amazon",
+    "salePrice": 999.99,
+    "usualPrice": 1299,
+    "discountPercent": 23,
+    "storeLink": "https://www.amazon.com",
+    "category": "Laptops",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Samsung Galaxy S26 Ultra 256GB (Unlocked)",
+    "store": "Amazon",
+    "salePrice": 949.99,
+    "usualPrice": 1399.99,
+    "discountPercent": 32,
+    "storeLink": "https://www.amazon.com",
+    "category": "Phones",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "LG 65-inch C6 OLED 4K TV",
+    "store": "Best Buy",
+    "salePrice": 1399.99,
+    "usualPrice": 2699.99,
+    "discountPercent": 48,
+    "storeLink": "https://www.bestbuy.com",
+    "category": "TV",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Nintendo Switch 2 + Mario Kart World Bundle",
+    "store": "Walmart",
+    "salePrice": 499,
+    "usualPrice": 549.99,
+    "discountPercent": 9,
+    "storeLink": "https://www.walmart.com",
+    "category": "Gaming",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Dyson V9 Motorbar Cordless Vacuum",
+    "store": "Target",
+    "salePrice": 269.99,
+    "usualPrice": 599.99,
+    "discountPercent": 55,
+    "storeLink": "https://www.target.com",
+    "category": "Home",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple AirTag 2",
+    "store": "Amazon",
+    "salePrice": 18,
+    "usualPrice": 29,
+    "discountPercent": 38,
+    "storeLink": "https://www.amazon.com",
+    "category": "Accessories",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple iPad 11-inch (A16, 128GB)",
+    "store": "Amazon",
+    "salePrice": 379,
+    "usualPrice": 449,
+    "discountPercent": 16,
+    "storeLink": "https://www.amazon.com",
+    "category": "Tablets",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Nike Women's Air Max Excee Shoes",
+    "store": "Amazon",
+    "salePrice": 59.97,
+    "usualPrice": 100,
+    "discountPercent": 40,
+    "storeLink": "https://www.amazon.com",
+    "category": "Fashion",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "TCL 65-inch S4CF LED 4K TV",
+    "store": "Best Buy",
+    "salePrice": 229.99,
+    "usualPrice": 469.99,
+    "discountPercent": 51,
+    "storeLink": "https://www.bestbuy.com",
+    "category": "TV",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple Watch Series 12 GPS 42mm",
+    "store": "Amazon",
+    "salePrice": 299,
+    "usualPrice": 399,
+    "discountPercent": 25,
+    "storeLink": "https://www.amazon.com",
+    "category": "Wearables",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "HP Omnibook 5 14-inch OLED Touchscreen Laptop",
+    "store": "Best Buy",
+    "salePrice": 449.99,
+    "usualPrice": 799.99,
+    "discountPercent": 44,
+    "storeLink": "https://www.bestbuy.com",
+    "category": "Laptops",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "JBL Flip 7 Portable Bluetooth Speaker",
+    "store": "Walmart",
+    "salePrice": 99.95,
+    "usualPrice": 149.95,
+    "discountPercent": 33,
+    "storeLink": "https://www.walmart.com",
+    "category": "Audio",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Anker Prime 100W GaN Charger",
+    "store": "Amazon",
+    "salePrice": 39.99,
+    "usualPrice": 69.99,
+    "discountPercent": 43,
+    "storeLink": "https://www.amazon.com",
+    "category": "Accessories",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Ninja SLUSHi Frozen Drink Maker",
+    "store": "Walmart",
+    "salePrice": 169,
+    "usualPrice": 319,
+    "discountPercent": 47,
+    "storeLink": "https://www.walmart.com",
+    "category": "Kitchen",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "LEGO Star Wars Millennium Falcon",
+    "store": "Walmart",
+    "salePrice": 260.99,
+    "usualPrice": 289.99,
+    "discountPercent": 10,
+    "storeLink": "https://www.walmart.com",
+    "category": "Toys",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Shark Detect Lift-Away Upright Vacuum",
+    "store": "Walmart",
+    "salePrice": 144,
+    "usualPrice": 380,
+    "discountPercent": 62,
+    "storeLink": "https://www.walmart.com",
+    "category": "Home",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Google Pixel 11 Pro XL",
+    "store": "Amazon",
+    "salePrice": 899,
+    "usualPrice": 1299,
+    "discountPercent": 31,
+    "storeLink": "https://www.amazon.com",
+    "category": "Phones",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple MacBook Neo 256GB",
+    "store": "Amazon",
+    "salePrice": 599,
+    "usualPrice": 699,
+    "discountPercent": 14,
+    "storeLink": "https://www.amazon.com",
+    "category": "Laptops",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple AirPods 4",
+    "store": "Walmart",
+    "salePrice": 89,
+    "usualPrice": 129.99,
+    "discountPercent": 32,
+    "storeLink": "https://www.walmart.com",
+    "category": "Audio",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple Watch SE 3 GPS 40mm",
+    "store": "Amazon",
+    "salePrice": 179,
+    "usualPrice": 249,
+    "discountPercent": 28,
+    "storeLink": "https://www.amazon.com",
+    "category": "Wearables",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Apple Pencil (USB-C)",
+    "store": "Walmart",
+    "salePrice": 49,
+    "usualPrice": 79,
+    "discountPercent": 38,
+    "storeLink": "https://www.walmart.com",
+    "category": "Accessories",
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "product": "Hisense 65-inch H5R1 4K Roku TV",
+    "store": "Walmart",
+    "salePrice": 228,
+    "usualPrice": 398,
+    "discountPercent": 43,
+    "storeLink": "https://www.walmart.com",
+    "category": "TV",
+    "checkedAt": "2026-11-28"
+  }
+]
